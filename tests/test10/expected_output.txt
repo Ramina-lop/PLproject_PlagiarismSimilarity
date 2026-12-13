@@ -1,0 +1,62 @@
+====================================================================
+                 PLAGIARISM & SIMILARITY REPORT
+====================================================================
+
+Document A: tests/test10/doc_a.txt  (7 words after cleaning)
+Document B: tests/test10/doc_b.txt  (7 words after cleaning)
+Settings: n-gram size = 3 | stop-word filter = ON | ignored words = 14 | rewrite threshold = 65.00%
+
+--- NOTES ---
+
+[!] The documents are identical after cleaning and stop-word filtering.
+
+--- CORE SIMILARITY METRICS ---
+
+Unique Words (Jaccard):       100.00%
+3-Gram Phrases (Jaccard):     100.00%
+Frequency Vector (Cosine):    100.00%
+Whole Text (Levenshtein):     100.00%
+
+Details:
+  Unique words    : A = 7, B = 7, common = 7, total unique = 7
+  Unique 3-grams  : A = 5, B = 5, common = 5, total unique = 5
+  Edit distance   : 0 edits (whole cleaned text)
+
+3-Gram Similarity Meter:
+[####################] 100.00%
+
+Risk levels:
+LOW <20% | MODERATE 20-50% | HIGH >50%
+
+VERDICT: HIGH SIMILARITY
+
+System Note:
+"ALERT! Significant textual overlap detected. A closer investigation is recommended."
+
+--- EXACT MATCHED PHRASES ---
+
+1. "hello world this"
+2. "world this test"
+3. "this test punctuation"
+4. "test punctuation extra"
+5. "punctuation extra spaces"
+
+Total unique matching phrases: 5
+
+--- REWRITE DETECTOR ---
+
+No suspicious rewrites found.
+
+--- SHARED KEYWORDS ---
+
+extra       - A: 1, B: 1
+hello       - A: 1, B: 1
+punctuation - A: 1, B: 1
+spaces      - A: 1, B: 1
+test        - A: 1, B: 1
+this        - A: 1, B: 1
+world       - A: 1, B: 1
+
+Reminder: similarity does not prove plagiarism. This tool only reports textual overlap.
+
+====================================================================

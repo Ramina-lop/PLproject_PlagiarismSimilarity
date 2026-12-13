@@ -1,0 +1,66 @@
+====================================================================
+                 PLAGIARISM & SIMILARITY REPORT
+====================================================================
+
+Document A: tests/test13/doc_a.txt  (12 words after cleaning)
+Document B: tests/test13/doc_b.txt  (13 words after cleaning)
+Settings: n-gram size = 4 | stop-word filter = OFF | ignored words = 0 | rewrite threshold = 65.00%
+
+--- CORE SIMILARITY METRICS ---
+
+Unique Words (Jaccard):       61.54%
+4-Gram Phrases (Jaccard):     46.15%
+Frequency Vector (Cosine):    86.52%
+Whole Text (Levenshtein):     72.06%
+
+Details:
+  Unique words    : A = 10, B = 11, common = 8, total unique = 13
+  Unique 4-grams  : A = 9, B = 10, common = 6, total unique = 13
+  Edit distance   : 19 edits (whole cleaned text)
+
+4-Gram Similarity Meter:
+[#########-----------] 46.15%
+
+Risk levels:
+LOW <20% | MODERATE 20-50% | HIGH >50%
+
+VERDICT: MODERATE SIMILARITY
+
+System Note:
+"Something feels familiar. There are noticeable similarities worth reviewing."
+
+--- EXACT MATCHED PHRASES ---
+
+1. "the quick brown fox"
+2. "quick brown fox jumps"
+3. "brown fox jumps over"
+4. "fox jumps over the"
+5. "jumps over the lazy"
+6. "over the lazy dog"
+
+Total unique matching phrases: 6
+
+--- REWRITE DETECTOR ---
+
+Found potentially rewritten fragments:
+
+A: "The quick brown fox jumps over the lazy dog in the garden."
+B: "Yesterday the quick brown fox jumps over the lazy dog near the river."
+Edit distance: 19
+Similarity: 72.06%
+Status: PARTIAL PARAPHRASE
+
+--- SHARED KEYWORDS ---
+
+the   - A: 3, B: 3
+brown - A: 1, B: 1
+dog   - A: 1, B: 1
+fox   - A: 1, B: 1
+jumps - A: 1, B: 1
+lazy  - A: 1, B: 1
+over  - A: 1, B: 1
+quick - A: 1, B: 1
+
+Reminder: similarity does not prove plagiarism. This tool only reports textual overlap.
+
+====================================================================

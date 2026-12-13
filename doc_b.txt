@@ -1,0 +1,1 @@
+Data structures organize data efficiently. Hash maps give fast lookup times in software applications. Stacks and queues manage the order of processing. Arrays store elements in a fixed order. Choosing the right structure for every task is a good habit.

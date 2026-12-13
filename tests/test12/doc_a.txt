@@ -1,0 +1,1 @@
+Software developers write clean code every day. Fast programs need good algorithms. Testing finds bugs before users do.

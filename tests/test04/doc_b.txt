@@ -1,0 +1,1 @@
+In my project I used binary search finds an element in a sorted array by repeatedly dividing the search interval in half to look up student records. The results were quick. I also tested a linear scan for comparison.

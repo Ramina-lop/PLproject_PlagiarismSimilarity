@@ -1,0 +1,77 @@
+====================================================================
+                 PLAGIARISM & SIMILARITY REPORT
+====================================================================
+
+Document A: tests/test05/doc_a.txt  (27 words after cleaning)
+Document B: tests/test05/doc_b.txt  (27 words after cleaning)
+Settings: n-gram size = 3 | stop-word filter = ON | ignored words = 14 | rewrite threshold = 65.00%
+
+--- CORE SIMILARITY METRICS ---
+
+Unique Words (Jaccard):       50.00%
+3-Gram Phrases (Jaccard):     19.05%
+Frequency Vector (Cosine):    66.67%
+Whole Text (Levenshtein):     68.68%
+
+Details:
+  Unique words    : A = 27, B = 27, common = 18, total unique = 36
+  Unique 3-grams  : A = 25, B = 25, common = 8, total unique = 42
+  Edit distance   : 57 edits (whole cleaned text)
+
+3-Gram Similarity Meter:
+[####----------------] 19.05%
+
+Risk levels:
+LOW <20% | MODERATE 20-50% | HIGH >50%
+
+VERDICT: LOW SIMILARITY
+
+System Note:
+"All clear. The documents have very little in common. Nothing suspicious detected."
+
+--- EXACT MATCHED PHRASES ---
+
+1. "fast lookup times"
+2. "stack follows last"
+3. "follows last first"
+4. "last first out"
+5. "problem by solving"
+6. "by solving smaller"
+7. "solving smaller versions"
+8. "smaller versions it"
+
+Total unique matching phrases: 8
+
+--- REWRITE DETECTOR ---
+
+Found potentially rewritten fragments:
+
+A: "A stack follows the last in first out rule."
+B: "A stack follows the last in first out principle."
+Edit distance: 6
+Similarity: 87.23%
+Status: LIKELY REWRITE
+
+A: "Recursion solves a big problem by solving smaller versions of it."
+B: "Recursion solves a large problem by solving smaller versions of it."
+Edit distance: 4
+Similarity: 93.94%
+Status: LIKELY REWRITE
+
+--- SHARED KEYWORDS ---
+
+by      - A: 1, B: 1
+fast    - A: 1, B: 1
+first   - A: 1, B: 1
+follows - A: 1, B: 1
+hash    - A: 1, B: 1
+it      - A: 1, B: 1
+last    - A: 1, B: 1
+lookup  - A: 1, B: 1
+maps    - A: 1, B: 1
+out     - A: 1, B: 1
+... and 8 more shared word(s).
+
+Reminder: similarity does not prove plagiarism. This tool only reports textual overlap.
+
+====================================================================

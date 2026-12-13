@@ -1,0 +1,54 @@
+====================================================================
+                 PLAGIARISM & SIMILARITY REPORT
+====================================================================
+
+Document A: tests/test08/doc_a.txt  (1 words after cleaning)
+Document B: tests/test08/doc_b.txt  (1 words after cleaning)
+Settings: n-gram size = 3 | stop-word filter = ON | ignored words = 14 | rewrite threshold = 65.00%
+
+--- NOTES ---
+
+[!] The documents are identical after cleaning and stop-word filtering.
+[!] Document A has only 1 word(s), fewer than n = 3. The whole text is used as one phrase.
+[!] Document B has only 1 word(s), fewer than n = 3. The whole text is used as one phrase.
+
+--- CORE SIMILARITY METRICS ---
+
+Unique Words (Jaccard):       100.00%
+3-Gram Phrases (Jaccard):     100.00%
+Frequency Vector (Cosine):    100.00%
+Whole Text (Levenshtein):     100.00%
+
+Details:
+  Unique words    : A = 1, B = 1, common = 1, total unique = 1
+  Unique 3-grams  : A = 1, B = 1, common = 1, total unique = 1
+  Edit distance   : 0 edits (whole cleaned text)
+
+3-Gram Similarity Meter:
+[####################] 100.00%
+
+Risk levels:
+LOW <20% | MODERATE 20-50% | HIGH >50%
+
+VERDICT: HIGH SIMILARITY
+
+System Note:
+"ALERT! Significant textual overlap detected. A closer investigation is recommended."
+
+--- EXACT MATCHED PHRASES ---
+
+1. "java"
+
+Total unique matching phrases: 1
+
+--- REWRITE DETECTOR ---
+
+No suspicious rewrites found.
+
+--- SHARED KEYWORDS ---
+
+java - A: 1, B: 1
+
+Reminder: similarity does not prove plagiarism. This tool only reports textual overlap.
+
+====================================================================

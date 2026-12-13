@@ -1,0 +1,81 @@
+====================================================================
+                 PLAGIARISM & SIMILARITY REPORT
+====================================================================
+
+Document A: tests/test12/doc_a.txt  (14 words after cleaning)
+Document B: tests/test12/doc_b.txt  (16 words after cleaning)
+Settings: n-gram size = 2 | stop-word filter = ON | ignored words = 19 | rewrite threshold = 50.00%
+
+--- CORE SIMILARITY METRICS ---
+
+Unique Words (Jaccard):       50.00%
+2-Gram Phrases (Jaccard):     33.33%
+Frequency Vector (Cosine):    66.82%
+Whole Text (Levenshtein):     70.75%
+
+Details:
+  Unique words    : A = 14, B = 16, common = 10, total unique = 20
+  Unique 2-grams  : A = 13, B = 15, common = 7, total unique = 21
+  Edit distance   : 31 edits (whole cleaned text)
+
+2-Gram Similarity Meter:
+[#######-------------] 33.33%
+
+Risk levels:
+LOW <20% | MODERATE 20-50% | HIGH >50%
+
+VERDICT: MODERATE SIMILARITY
+
+System Note:
+"Something feels familiar. There are noticeable similarities worth reviewing."
+
+--- EXACT MATCHED PHRASES ---
+
+1. "code every"
+2. "every day"
+3. "day programs"
+4. "programs need"
+5. "need algorithms"
+6. "bugs before"
+7. "before users"
+
+Total unique matching phrases: 7
+
+--- REWRITE DETECTOR ---
+
+Found potentially rewritten fragments:
+
+A: "Software developers write clean code every day."
+B: "Software engineers write clear code every day."
+Edit distance: 7
+Similarity: 84.78%
+Status: LIKELY REWRITE
+
+A: "Fast programs need good algorithms."
+B: "Fast programs need smart algorithms."
+Edit distance: 5
+Similarity: 85.71%
+Status: LIKELY REWRITE
+
+A: "Testing finds bugs before users do."
+B: "Debugging removes bugs before users see them."
+Edit distance: 19
+Similarity: 56.82%
+Status: PARTIAL PARAPHRASE
+
+--- SHARED KEYWORDS ---
+
+algorithms - A: 1, B: 1
+before     - A: 1, B: 1
+bugs       - A: 1, B: 1
+code       - A: 1, B: 1
+day        - A: 1, B: 1
+every      - A: 1, B: 1
+need       - A: 1, B: 1
+programs   - A: 1, B: 1
+users      - A: 1, B: 1
+write      - A: 1, B: 1
+
+Reminder: similarity does not prove plagiarism. This tool only reports textual overlap.
+
+====================================================================

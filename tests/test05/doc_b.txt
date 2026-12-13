@@ -1,0 +1,1 @@
+Hash maps give fast lookup times for developers. A stack follows the last in first out principle. Recursion solves a large problem by solving smaller versions of it. Weather forecasts are hard to predict.

@@ -1,0 +1,1 @@
+This document contains a few simple sentences. It is compared with an empty file.

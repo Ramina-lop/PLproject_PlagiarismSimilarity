@@ -1,0 +1,73 @@
+====================================================================
+                 PLAGIARISM & SIMILARITY REPORT
+====================================================================
+
+Document A: tests/test04/doc_a.txt  (24 words after cleaning)
+Document B: tests/test04/doc_b.txt  (29 words after cleaning)
+Settings: n-gram size = 3 | stop-word filter = ON | ignored words = 14 | rewrite threshold = 65.00%
+
+--- CORE SIMILARITY METRICS ---
+
+Unique Words (Jaccard):       35.14%
+3-Gram Phrases (Jaccard):     25.64%
+Frequency Vector (Cosine):    54.62%
+Whole Text (Levenshtein):     55.49%
+
+Details:
+  Unique words    : A = 23, B = 27, common = 13, total unique = 37
+  Unique 3-grams  : A = 22, B = 27, common = 10, total unique = 39
+  Edit distance   : 81 edits (whole cleaned text)
+
+3-Gram Similarity Meter:
+[#####---------------] 25.64%
+
+Risk levels:
+LOW <20% | MODERATE 20-50% | HIGH >50%
+
+VERDICT: MODERATE SIMILARITY
+
+System Note:
+"Something feels familiar. There are noticeable similarities worth reviewing."
+
+--- EXACT MATCHED PHRASES ---
+
+1. "binary search finds"
+2. "search finds element"
+3. "finds element sorted"
+4. "element sorted array"
+5. "sorted array by"
+6. "array by repeatedly"
+7. "by repeatedly dividing"
+8. "repeatedly dividing search"
+9. "dividing search interval"
+10. "search interval half"
+
+Total unique matching phrases: 10
+
+--- REWRITE DETECTOR ---
+
+Found potentially rewritten fragments:
+
+A: "Binary search finds an element in a sorted array by repeatedly dividing the search interval in half."
+B: "In my project I used binary search finds an element in a sorted array by repeatedly dividing the search interval in half to look up student records."
+Edit distance: 48
+Similarity: 67.35%
+Status: PARTIAL PARAPHRASE
+
+--- SHARED KEYWORDS ---
+
+search   - A: 2, B: 2
+array    - A: 1, B: 1
+binary   - A: 1, B: 1
+by       - A: 1, B: 1
+dividing - A: 1, B: 1
+element  - A: 1, B: 1
+finds    - A: 1, B: 1
+half     - A: 1, B: 1
+interval - A: 1, B: 1
+linear   - A: 1, B: 1
+... and 3 more shared word(s).
+
+Reminder: similarity does not prove plagiarism. This tool only reports textual overlap.
+
+====================================================================

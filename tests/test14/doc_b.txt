@@ -1,0 +1,1 @@
+Hash maps give fast lookup times for developers.

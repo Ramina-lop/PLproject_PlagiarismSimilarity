@@ -1,0 +1,63 @@
+====================================================================
+                 PLAGIARISM & SIMILARITY REPORT
+====================================================================
+
+Document A: tests/test03/doc_a.txt  (22 words after cleaning)
+Document B: tests/test03/doc_b.txt  (24 words after cleaning)
+Settings: n-gram size = 3 | stop-word filter = ON | ignored words = 14 | rewrite threshold = 65.00%
+
+--- CORE SIMILARITY METRICS ---
+
+Unique Words (Jaccard):       33.33%
+3-Gram Phrases (Jaccard):     16.67%
+Frequency Vector (Cosine):    48.04%
+Whole Text (Levenshtein):     51.15%
+
+Details:
+  Unique words    : A = 20, B = 24, common = 11, total unique = 33
+  Unique 3-grams  : A = 20, B = 22, common = 6, total unique = 36
+  Edit distance   : 85 edits (whole cleaned text)
+
+3-Gram Similarity Meter:
+[###-----------------] 16.67%
+
+Risk levels:
+LOW <20% | MODERATE 20-50% | HIGH >50%
+
+VERDICT: LOW SIMILARITY
+
+System Note:
+"All clear. The documents have very little in common. Nothing suspicious detected."
+
+--- EXACT MATCHED PHRASES ---
+
+1. "language students learn"
+2. "students learn variables"
+3. "learn variables loops"
+4. "variables loops methods"
+5. "loops methods first"
+6. "methods first weeks"
+
+Total unique matching phrases: 6
+
+--- REWRITE DETECTOR ---
+
+No suspicious rewrites found.
+
+--- SHARED KEYWORDS ---
+
+learn     - A: 2, B: 1
+first     - A: 1, B: 1
+language  - A: 1, B: 1
+loops     - A: 1, B: 1
+methods   - A: 1, B: 1
+popular   - A: 1, B: 1
+store     - A: 1, B: 1
+students  - A: 1, B: 1
+values    - A: 1, B: 1
+variables - A: 1, B: 1
+... and 1 more shared word(s).
+
+Reminder: similarity does not prove plagiarism. This tool only reports textual overlap.
+
+====================================================================

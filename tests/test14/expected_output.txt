@@ -1,0 +1,58 @@
+====================================================================
+                 PLAGIARISM & SIMILARITY REPORT
+====================================================================
+
+Document A: tests/test14/doc_a.txt  (8 words after cleaning)
+Document B: tests/test14/doc_b.txt  (7 words after cleaning)
+Settings: n-gram size = 3 | stop-word filter = ON | ignored words = 14 | rewrite threshold = 55.00%
+
+--- CORE SIMILARITY METRICS ---
+
+Unique Words (Jaccard):       50.00%
+3-Gram Phrases (Jaccard):     10.00%
+Frequency Vector (Cosine):    66.82%
+Whole Text (Levenshtein):     59.65%
+
+Details:
+  Unique words    : A = 8, B = 7, common = 5, total unique = 10
+  Unique 3-grams  : A = 6, B = 5, common = 1, total unique = 10
+  Edit distance   : 23 edits (whole cleaned text)
+
+3-Gram Similarity Meter:
+[##------------------] 10.00%
+
+Risk levels:
+LOW <20% | MODERATE 20-50% | HIGH >50%
+
+VERDICT: LOW SIMILARITY
+
+System Note:
+"All clear. The documents have very little in common. Nothing suspicious detected."
+
+--- EXACT MATCHED PHRASES ---
+
+1. "fast lookup times"
+
+Total unique matching phrases: 1
+
+--- REWRITE DETECTOR ---
+
+Found potentially rewritten fragments:
+
+A: "Hash maps provide fast lookup times in software applications."
+B: "Hash maps give fast lookup times for developers."
+Edit distance: 25
+Similarity: 58.33%
+Status: PARTIAL PARAPHRASE
+
+--- SHARED KEYWORDS ---
+
+fast   - A: 1, B: 1
+hash   - A: 1, B: 1
+lookup - A: 1, B: 1
+maps   - A: 1, B: 1
+times  - A: 1, B: 1
+
+Reminder: similarity does not prove plagiarism. This tool only reports textual overlap.
+
+====================================================================

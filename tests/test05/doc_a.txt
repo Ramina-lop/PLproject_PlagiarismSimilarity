@@ -1,0 +1,1 @@
+Hash maps provide fast lookup times in software applications. A stack follows the last in first out rule. Recursion solves a big problem by solving smaller versions of it. Sorting makes searching easier.

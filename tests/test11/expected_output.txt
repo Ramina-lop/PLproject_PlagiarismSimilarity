@@ -1,0 +1,49 @@
+====================================================================
+                 PLAGIARISM & SIMILARITY REPORT
+====================================================================
+
+Document A: tests/test11/doc_a.txt  (12 words after cleaning)
+Document B: tests/test11/doc_b.txt  (15 words after cleaning)
+Settings: n-gram size = 3 | stop-word filter = ON | ignored words = 14 | rewrite threshold = 65.00%
+
+--- CORE SIMILARITY METRICS ---
+
+Unique Words (Jaccard):       30.77%
+3-Gram Phrases (Jaccard):     0.00%
+Frequency Vector (Cosine):    72.93%
+Whole Text (Levenshtein):     29.47%
+
+Details:
+  Unique words    : A = 8, B = 9, common = 4, total unique = 13
+  Unique 3-grams  : A = 10, B = 13, common = 0, total unique = 23
+  Edit distance   : 67 edits (whole cleaned text)
+
+3-Gram Similarity Meter:
+[--------------------] 0.00%
+
+Risk levels:
+LOW <20% | MODERATE 20-50% | HIGH >50%
+
+VERDICT: LOW SIMILARITY
+
+System Note:
+"All clear. The documents have very little in common. Nothing suspicious detected."
+
+--- EXACT MATCHED PHRASES ---
+
+No exact matching phrases found.
+
+--- REWRITE DETECTOR ---
+
+No suspicious rewrites found.
+
+--- SHARED KEYWORDS ---
+
+data       - A: 4, B: 3
+loops      - A: 2, B: 4
+repeat     - A: 1, B: 1
+structures - A: 1, B: 1
+
+Reminder: similarity does not prove plagiarism. This tool only reports textual overlap.
+
+====================================================================

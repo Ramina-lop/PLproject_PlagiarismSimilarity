@@ -1,0 +1,1 @@
+Software engineers write clear code every day. Fast programs need smart algorithms. Debugging removes bugs before users see them.

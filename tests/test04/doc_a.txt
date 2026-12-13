@@ -1,0 +1,1 @@
+Binary search finds an element in a sorted array by repeatedly dividing the search interval in half. This makes it much faster than a linear scan. Sorting the data first is required.

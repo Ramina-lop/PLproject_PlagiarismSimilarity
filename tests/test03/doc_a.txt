@@ -1,0 +1,1 @@
+Java is a popular programming language. Students learn variables, loops and methods in the first weeks. Arrays store many values of the same type. Practice is the best way to learn programming.

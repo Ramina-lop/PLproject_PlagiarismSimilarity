@@ -1,0 +1,1 @@
+Data structures hold data. Data helps programs and loops help programs repeat work. Loops loops loops.
