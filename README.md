@@ -1,8 +1,8 @@
 # Plagiarism & Text Similarity Checker
 
-**Student name:** `[Your Name]`
-**Group:** `[Your Group]`
-**College:** `[Your College]`
+**Student name:** `Ramina Zununova`
+**Group:** `Sca-25B`
+**College:** `Ala-Too IT&BUSSINES College`
 
 ## Project overview
 
@@ -94,14 +94,14 @@ Each folder `tests/testNN/` contains `doc_a.txt`, `doc_b.txt` and `expected_outp
 
 ## Screenshots
 
-- Program start and questions: `[screenshot placeholder]`
-- Report with metrics and risk level: `[screenshot placeholder]`
-- Rewrite detector and shared keywords: `[screenshot placeholder]`
-- Edge case (empty document): `[screenshot placeholder]`
+- Program start and questions: `images/programestart.png`
+- Report with metrics and risk level: `images/metrixrisk.png`
+- Rewrite detector and shared keywords: `images/rewritedetector.png`
+- Edge case (empty document): `images/edgecase.png`
 
 ## Presentation
 
-Presentation link: `[add link here]`
+Presentation link: `https://canva.link/zw6pe4jpdvtma15`
 
 ## Video demonstration
 
