@@ -94,14 +94,23 @@ Each folder `tests/testNN/` contains `doc_a.txt`, `doc_b.txt` and `expected_outp
 
 ## Screenshots
 
-- Program start and questions: `images/programestart.png`
-- Report with metrics and risk level: `images/metrixrisk.png`
-- Rewrite detector and shared keywords: `images/rewritedetector.png`
-- Edge case (empty document): `images/edgecase.png`
+### Program Start and Questions
+![Program start and questions](images/programestart.png)
+
+### Report with Metrics and Risk Level
+![Report with metrics and risk level](images/metrixrisk.png)
+
+### Rewrite Detector and Shared Keywords
+![Rewrite detector and shared keywords](images/rewritedetector.png)
+
+### Edge Case (Empty Document)
+![Edge case (empty document)](images/edgecase.png)
+
+
 
 ## Presentation
 
-Presentation link: `https://canva.link/zw6pe4jpdvtma15`
+View the full project presentation on Canva: [Open Presentation](https://canva.link/zw6pe4jpdvtma15)
 
 ## Video demonstration
 
