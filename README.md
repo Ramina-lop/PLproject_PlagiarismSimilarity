@@ -114,7 +114,10 @@ View the full project presentation on Canva: [Open Presentation](https://canva.l
 
 ## Video demonstration
 
-Video link: `[add link here]`
+Video link: [Watch Video](https://drive.google.com/file/d/1hiG609qYcXIXkFpZ3tEv9OJDg3iw6K--/view?usp=drivesdk)
+
+
+
 
 ## Challenges and possible future improvements
 
